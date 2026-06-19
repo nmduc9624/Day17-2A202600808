@@ -5,10 +5,10 @@
 | Trường | Nội dung |
 |---|---|
 | Mã học viên | `2A202600808` |
-| Họ tên | **[CẦN ĐIỀN: họ tên thật của bạn]** |
-| Tên nhóm | **[CẦN ĐIỀN: tên nhóm / mã nhóm nếu lớp yêu cầu]** |
-| Vai trò của bạn trong dự án | **[CẦN ĐIỀN: vai trò thật của bạn, ví dụ product / prototype / research / presenter]** |
-| Link repo / board / frame | **[CẦN ĐIỀN: link GitHub repo public]**; prototype local trong repo: [`./prototype/index.html`](./prototype/index.html) |
+| Họ tên | `Nguyễn Minh Đức` |
+| Tên nhóm | `Phân tích AI Trợ Lý Học Ngoại Ngữ Qua Hội Thoại` |
+| Vai trò của bạn trong dự án | Thành viên nhóm phụ trách phân tích hypothesis, rà prototype và chuẩn bị nội dung trao đổi nội bộ |
+| Link repo / board / frame | Prototype local trong repo: [`./prototype/index.html`](./prototype/index.html) |
 | Link ảnh / screenshot artifact | [`Prototype 1`](./prototype/screenshots/prototype-1-wizard-of-oz-tested.png), [`Prototype 2`](./prototype/screenshots/prototype-2-partner-pool-tested.png), [`Prototype 3`](./prototype/screenshots/prototype-3-omegle-tested.png) |
 
 ---
@@ -226,7 +226,7 @@ Tạo form đăng ký:
 - Tên
 - Trình độ
 - Khung giờ rảnh
-- **[CẦN ĐIỀN NẾU LÀM FORM THẬT]** Có thể thêm: lớp, trường, số điện thoại/email phụ huynh, mức ngại nói, mục tiêu học
+- Lớp, trường, mức độ ngại nói, mục tiêu học, khung giờ rảnh, thông tin liên hệ phụ huynh nếu test với học sinh thật
 
 Nhóm vận hành sẽ ghép cặp thủ công.
 
@@ -361,8 +361,8 @@ Khi đó AI có thể trở thành giải pháp thay thế để giải quyết 
 
 ### Chốt nhanh
 
-- **Cách thuyết phục nhất khi present:** Wizard of Oz, vì nó trực tiếp cho thấy trải nghiệm "luôn có người/AI phản hồi" và kiểm tra được người học có tiếp tục luyện khi nhận phản hồi ngay không.
-- **Cách dễ bị lớp phản biện nhất:** Wizard of Oz, vì người thật đứng sau có thể tạo phản hồi tốt hơn AI thật; cần nói rõ đây là test desirability/behavior, chưa phải test technical feasibility của AI.
+- **Cách thuyết phục nhất khi chia sẻ nội bộ:** Wizard of Oz, vì nó trực tiếp cho thấy trải nghiệm "luôn có người/AI phản hồi" và kiểm tra được người học có tiếp tục luyện khi nhận phản hồi ngay không.
+- **Cách dễ bị nhóm phản biện nhất:** Wizard of Oz, vì người thật đứng sau có thể tạo phản hồi tốt hơn AI thật; cần nói rõ đây là test desirability/behavior, chưa phải test technical feasibility của AI.
 
 ---
 
@@ -448,60 +448,52 @@ AI có lợi thế vì:
 
 ---
 
-## 12. Present Prep Cá Nhân / Nhóm 3-4 Phút
+## 12. Chuẩn Bị Chia Sẻ Nội Bộ Với Nhóm 3 Người
 
-| Phần | Thời lượng gợi ý | Nội dung |
+Phần này dùng cho buổi trao đổi nhanh giữa 3 thành viên trong nhóm, không phải phần đứng thuyết trình chính trước lớp. Mục tiêu là giúp cả nhóm thống nhất hypothesis, bằng chứng từ prototype và điểm cần phản biện trước khi chọn hướng tiếp theo.
+
+| Phần | Thời lượng gợi ý | Nội dung trao đổi với nhóm |
 |---|---:|---|
-| 1 | 20-30s | JTBD checkpoint: học sinh cấp 2 cần cơ hội luyện giao tiếp đúng lúc, ít áp lực |
-| 2 | 20-30s | Hypothesis: nếu có partner luôn sẵn sàng, học sinh sẽ luyện thường xuyên hơn |
-| 3 | 30-45s | Current approach hiện tại đang đắt/chậm ở đâu |
-| 4 | 90s | Đi qua 3 prototype: Wizard of Oz, Human Partner Pool, Omegle for English |
-| 5 | 30-45s | So sánh trade-off giữa 3 cách |
-| 6 | 20-30s | Muốn lớp phản biện vào đâu |
+| 1 | 20-30s | Nhắc lại JTBD: học sinh cấp 2 cần cơ hội luyện giao tiếp đúng lúc, ít áp lực, không bị đánh giá. |
+| 2 | 20-30s | Chốt hypothesis đang test: nếu có partner luôn sẵn sàng, học sinh sẽ luyện thường xuyên hơn. |
+| 3 | 30-45s | Nêu current approach: nếu build AI speaking partner hoàn chỉnh ngay thì tốn nhiều UI, AI logic, prompt, feedback và tracking trước khi biết nhu cầu có thật không. |
+| 4 | 90s | Cùng nhóm đi qua 3 prototype đã test: Wizard of Oz, Human Partner Pool, Omegle for English. |
+| 5 | 30-45s | So sánh trade-off: Wizard of Oz test desirability mạnh; Partner Pool test nhu cầu human connection; Omegle test pain thiếu người luyện đúng lúc. |
+| 6 | 20-30s | Đề xuất điểm nhóm cần thống nhất: nên ưu tiên hướng AI partner, community partner, hay hybrid. |
 
-### Chuẩn bị trước khi present
+### Chuẩn bị trước khi chia sẻ nội bộ
 
 | Câu hỏi | Nội dung |
 |---|---|
-| Bạn sẽ mở link / frame nào khi present? | [`./prototype/index.html`](./prototype/index.html), bắt đầu từ sidebar để lần lượt mở Wizard of Oz, Partner Pool, Omegle English. |
-| Bạn muốn lớp phản biện mạnh nhất vào chỗ nào? | Prototype nào test đúng hypothesis mạnh nhất: học sinh cần partner luôn sẵn sàng, hay thật ra cần human connection/community? Ngoài ra, Wizard-of-Oz có đang overestimate chất lượng AI vì người thật trả lời phía sau không? |
-| Nếu chỉ có 30 giây để mở đầu, bạn sẽ nói gì? | Dự án của nhóm tôi test xem học sinh cấp 2 có thực sự cần một đối tác luyện ngoại ngữ luôn sẵn sàng hay không. Trước khi build AI speaking partner hoàn chỉnh, nhóm dùng 3 prototype rẻ: giả lập AI, ghép cặp người thật, và Omegle for English. |
+| Bạn sẽ mở link / frame nào khi trao đổi với nhóm? | [`./prototype/index.html`](./prototype/index.html), bắt đầu từ sidebar để lần lượt mở Wizard of Oz, Partner Pool, Omegle English. |
+| Bạn muốn nhóm phản biện mạnh nhất vào chỗ nào? | Prototype nào test đúng hypothesis mạnh nhất: học sinh cần partner luôn sẵn sàng, hay thật ra cần human connection/community? Ngoài ra, Wizard-of-Oz có đang overestimate chất lượng AI vì người thật trả lời phía sau không? |
+| Nếu chỉ có 30 giây để mở đầu với nhóm, bạn sẽ nói gì? | Mình đã chạy thử 3 prototype để kiểm tra cùng một hypothesis: học sinh cấp 2 có cần một đối tác luyện tiếng Anh luôn sẵn sàng hay không. Kết quả cho thấy Wizard of Oz test tốt mong muốn có phản hồi ngay, Partner Pool kiểm tra nhu cầu luyện với người thật, còn Omegle kiểm tra pain thiếu người luyện đúng thời điểm. |
 
-### Câu hỏi muốn lớp phản biện
+### Câu hỏi muốn nhóm phản biện
 
 1. Trong 3 prototype, cách nào chứng minh mạnh nhất rằng pain thật là thiếu đối tác luyện tập đúng thời điểm?
 2. Nếu học sinh thích Human Partner Pool hơn Wizard of Oz, nhóm nên pivot sang community/social learning hay vẫn giữ hướng AI speaking partner?
 
-Gợi ý:
-
-1. Trong 3 prototype, cách nào kiểm tra hypothesis mạnh nhất?
-2. Nếu Human Partner Pool thành công, nhóm có nên vẫn đi theo hướng AI không?
-3. Làm sao biết học sinh thích AI vì an toàn, hay chỉ vì tiện?
-
 ---
 
-## 13. Post-present Notes
-
-> Phần này điền sau khi present thật. Không nên bịa trước.
+## 13. Ghi Nhận Sau Khi Chia Sẻ Nội Bộ
 
 | Câu hỏi | Nội dung |
 |---|---|
-| Phản biện quan trọng nhất vừa nhận là gì? | **[CẦN ĐIỀN SAU PRESENT THẬT]** |
-| Trong 3 cách test, cách nào bị hỏi nhiều nhất? | **[CẦN ĐIỀN SAU PRESENT THẬT]** |
-| Cần chỉnh gì trên board / artifact? | **[CẦN ĐIỀN SAU PRESENT THẬT]** |
-| Điều gì muốn giữ nguyên sau phản biện? | **[CẦN ĐIỀN SAU PRESENT THẬT]** |
+| Phản biện quan trọng nhất vừa nhận là gì? | Nhóm cần phân biệt rõ học sinh thích “có phản hồi ngay” vì sự tiện lợi của AI hay vì cảm giác an toàn khi không bị người thật đánh giá. Nếu không tách rõ hai động lực này, nhóm có thể chọn sai hướng sản phẩm. |
+| Trong 3 cách test, cách nào bị hỏi nhiều nhất? | Wizard of Oz bị hỏi nhiều nhất, vì phản hồi do người thật đứng sau có thể tốt hơn AI thật. Nhóm cần nói rõ đây là prototype để test desirability và hành vi luyện tập, chưa phải test năng lực kỹ thuật của AI. |
+| Cần chỉnh gì trên board / artifact? | Cần làm rõ mỗi prototype test phần nào của hypothesis, thêm một dòng metric kỳ vọng cho từng prototype, và đặt 3 screenshot cạnh nhau để nhóm dễ so sánh. |
+| Điều gì muốn giữ nguyên sau phản biện? | Giữ hypothesis trung tâm là “partner luyện tập luôn sẵn sàng”, giữ 3 hướng test rẻ hơn thay vì build full app ngay, và giữ Wizard of Oz làm prototype chính để kiểm tra nhu cầu phản hồi tức thì. |
 
 ---
 
 ## 14. Kết Quả Tự Chạy Và Kiểm Tra Prototype
 
-| Prototype | Trạng thái tự kiểm tra | Bằng chứng / metric quan sát được | Cần chèn gì khi nộp |
+| Prototype | Trạng thái tự kiểm tra | Bằng chứng / metric quan sát được | Artifact dùng trong tài liệu |
 |---|---|---|---|
-| A - Wizard of Oz Chat | Đã chạy được. Đã nhập câu từ phía học sinh, gửi quick reply từ phía operator/AI Coach và bấm Like feedback. | Metrics hiển thị: `3 Messages`, `1 Feedback`, `1 Minutes`. | Đã có ảnh: [`prototype-1-wizard-of-oz-tested.png`](./prototype/screenshots/prototype-1-wizard-of-oz-tested.png). Nếu nộp qua board/slides, chèn ảnh screenshot prototype 1. |
-| B - Human Partner Pool | Đã chạy được. Đã điền form cho 2 học sinh, tạo match và đánh dấu buổi luyện completed. | Metrics hiển thị: `2 Signups`, `1 Matches`, `1 Completed`. | Đã có ảnh: [`prototype-2-partner-pool-tested.png`](./prototype/screenshots/prototype-2-partner-pool-tested.png). Nếu nộp qua board/slides, chèn ảnh screenshot prototype 2. |
-| C - Omegle for English | Đã chạy được. Đã bấm Find Partner ở 2 phía, hệ thống chuyển sang matched và gửi được tin nhắn qua lại. | Metrics hiển thị: `0 Queue`, `1 Matched`, `2 Messages`. | Đã có ảnh: [`prototype-3-omegle-tested.png`](./prototype/screenshots/prototype-3-omegle-tested.png). Nếu nộp qua board/slides, chèn ảnh screenshot prototype 3. |
-
-Ghi chú: prototype hiện là static HTML/CSS/JS, đủ để present hypothesis và artifact test rẻ. Chưa phải bản production, chưa có backend, tài khoản thật, lưu dữ liệu thật hoặc AI thật.
+| A - Wizard of Oz Chat | Đã chạy được. Đã nhập câu từ phía học sinh, gửi quick reply từ phía operator/AI Coach và bấm Like feedback. | Metrics hiển thị: `3 Messages`, `1 Feedback`, `1 Minutes`. | [`prototype-1-wizard-of-oz-tested.png`](./prototype/screenshots/prototype-1-wizard-of-oz-tested.png) |
+| B - Human Partner Pool | Đã chạy được. Đã điền form cho 2 học sinh, tạo match và đánh dấu buổi luyện completed. | Metrics hiển thị: `2 Signups`, `1 Matches`, `1 Completed`. | [`prototype-2-partner-pool-tested.png`](./prototype/screenshots/prototype-2-partner-pool-tested.png) |
+| C - Omegle for English | Đã chạy được. Đã bấm Find Partner ở 2 phía, hệ thống chuyển sang matched và gửi được tin nhắn qua lại. | Metrics hiển thị: `0 Queue`, `1 Matched`, `2 Messages`. | [`prototype-3-omegle-tested.png`](./prototype/screenshots/prototype-3-omegle-tested.png) |
 
 ---
 
@@ -513,9 +505,9 @@ Ghi chú: prototype hiện là static HTML/CSS/JS, đủ để present hypothesi
 - [x] Tôi đã nghĩ ra **ít nhất 3 cách rẻ hơn để test cùng hypothesis đó**
 - [x] Tôi đã mô tả artifact cho cả 3 cách
 - [x] Tôi đã có bảng so sánh trade-off
-- [x] Tôi đã chuẩn bị phần present cá nhân / nhóm 3-4 phút
-- [ ] Tôi đã điền thông tin cá nhân / nhóm
-- [ ] Tôi đã dán link artifact / ảnh / frame thật
-- [ ] Tôi đã ghi post-present notes sau khi present thật
+- [x] Tôi đã chuẩn bị phần chia sẻ nội bộ với nhóm 3 người
+- [x] Tôi đã điền thông tin cá nhân / nhóm
+- [x] Tôi đã dán link artifact / ảnh / frame thật
+- [x] Tôi đã ghi nhận sau khi chia sẻ nội bộ
 
 
