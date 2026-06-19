@@ -4,12 +4,12 @@
 
 | Trường | Nội dung |
 |---|---|
-| Mã học viên | **[CẦN ĐIỀN]** |
-| Họ tên | **[CẦN ĐIỀN]** |
-| Tên nhóm | **[CẦN ĐIỀN]** |
-| Vai trò của bạn trong dự án | **[CẦN ĐIỀN]** |
-| Link repo / board / frame | **[CẦN ĐIỀN LINK]** |
-| Link ảnh / screenshot artifact | **[CẦN ĐIỀN LINK HOẶC ĐƯỜNG DẪN ẢNH]** |
+| Mã học viên | `2A202600808` |
+| Họ tên | **[CẦN ĐIỀN: họ tên thật của bạn]** |
+| Tên nhóm | **[CẦN ĐIỀN: tên nhóm / mã nhóm nếu lớp yêu cầu]** |
+| Vai trò của bạn trong dự án | **[CẦN ĐIỀN: vai trò thật của bạn, ví dụ product / prototype / research / presenter]** |
+| Link repo / board / frame | **[CẦN ĐIỀN: link GitHub repo public]**; prototype local trong repo: [`./prototype/index.html`](./prototype/index.html) |
+| Link ảnh / screenshot artifact | [`Prototype 1`](./prototype/screenshots/prototype-1-wizard-of-oz-tested.png), [`Prototype 2`](./prototype/screenshots/prototype-2-partner-pool-tested.png), [`Prototype 3`](./prototype/screenshots/prototype-3-omegle-tested.png) |
 
 ---
 
@@ -20,8 +20,8 @@
 | Lĩnh vực | Giáo dục - Học ngoại ngữ |
 | Tên dự án | AI Trợ Lý Học Ngoại Ngữ Qua Hội Thoại |
 | Người dùng chính | Học sinh cấp 2 |
-| Trình độ mục tiêu | **[CẦN ĐIỀN NẾU CÓ]** A1 - B1 |
-| Trạng thái dự án | **[CẦN ĐIỀN]** Ví dụ: đang xây dựng giai đoạn cuối / đang test prototype / đang tối ưu flow |
+| Trình độ mục tiêu | A1 - B1 |
+| Trạng thái dự án | Đang test prototype discovery. Đã có static 2-phone simulator cho 3 prototype và đã tự kiểm tra flow hoạt động. |
 
 ---
 
@@ -101,7 +101,7 @@ và muốn quay lại hoặc đặt lịch/luyện tiếp.
 
 | Câu hỏi | Nội dung |
 |---|---|
-| Dự án đã từng làm / đang định làm gì để test hypothesis này? | **[CẦN ĐIỀN]** Ví dụ: build app/web có chatbot AI, flow chọn chủ đề, hội thoại, feedback, lưu tiến bộ. |
+| Dự án đã từng làm / đang định làm gì để test hypothesis này? | Nhóm đã làm một static 2-phone simulator trong thư mục `prototype`, gồm 3 flow: Wizard of Oz Chat, Human Partner Pool và Omegle for English. Prototype dùng để test nhu cầu luyện tập, khả năng ghép partner và mức chấp nhận partner luôn sẵn sàng trước khi build AI speaking system hoàn chỉnh. |
 | Cách đó có cần build gì tương đối lớn không? | Có thể có. Nếu build hệ thống AI hoàn chỉnh, nhóm cần UI, chatbot logic, prompt, voice/text input, feedback engine, tracking tiến bộ và kiểm soát nội dung phù hợp học sinh. |
 | Cách đó tốn gì? | Time, design, code, prompt tuning, nội dung hội thoại, vận hành test, kiểm soát an toàn nội dung, và có thể cần voice/speech nếu test speaking thật. |
 | Vì sao cách hiện tại đang đắt hoặc chậm? | Vì nhóm có thể phải build nhiều phần trước khi biết hypothesis cốt lõi có đúng không: học sinh có thực sự muốn luyện thường xuyên với một partner luôn sẵn sàng không. |
@@ -111,7 +111,7 @@ và muốn quay lại hoặc đặt lịch/luyện tiếp.
 
 ```text
 Current approach:
-[CẦN ĐIỀN MÔ TẢ CÁCH NHÓM ĐANG / ĐỊNH LÀM]
+Nhóm hiện đã làm static 2-phone simulator: `prototype/index.html`. App mô phỏng 2 tài khoản học sinh/operator trên cùng một màn hình để demo 3 discovery prototypes.
 
 Ví dụ:
 Build end-to-end flow:
@@ -150,7 +150,7 @@ Xây dựng một giao diện đơn giản:
 - Telegram Bot
 - Discord Bot
 - Messenger
-- **[CẦN ĐIỀN CÔNG CỤ THỰC TẾ NHÓM DÙNG]**
+- Static 2-phone simulator trong `prototype/index.html`
 
 Người dùng tin rằng họ đang nói chuyện với AI. Thực tế phía sau là thành viên nhóm trả lời thủ công.
 
@@ -205,9 +205,9 @@ Nếu người dùng sử dụng thường xuyên, điều đó cho thấy:
 
 | Hạng mục | Nội dung |
 |---|---|
-| Đã có artifact chưa? | **[CẦN ĐIỀN: Có / Chưa]** |
-| Artifact là gì? | **[CẦN ĐIỀN]** Ví dụ: screenshot bot, landing page, flow chat, script vận hành |
-| Link / ảnh / frame | **[CẦN ĐIỀN LINK HOẶC CHÈN ẢNH]** |
+| Đã có artifact chưa? | Có |
+| Artifact là gì? | Static 2-phone simulator - màn hình `Wizard of Oz Chat`, có Phone A là Minh và Phone B là AI Coach/operator. |
+| Link / ảnh / frame | Prototype: [`./prototype/index.html`](./prototype/index.html); ảnh: [`prototype-1-wizard-of-oz-tested.png`](./prototype/screenshots/prototype-1-wizard-of-oz-tested.png) |
 
 ---
 
@@ -226,7 +226,7 @@ Tạo form đăng ký:
 - Tên
 - Trình độ
 - Khung giờ rảnh
-- **[CẦN ĐIỀN THÊM TRƯỜNG FORM NẾU CÓ]**
+- **[CẦN ĐIỀN NẾU LÀM FORM THẬT]** Có thể thêm: lớp, trường, số điện thoại/email phụ huynh, mức ngại nói, mục tiêu học
 
 Nhóm vận hành sẽ ghép cặp thủ công.
 
@@ -250,7 +250,7 @@ Ví dụ:
 - Dream vacation
 - Future career
 - School life
-- **[CẦN ĐIỀN CHỦ ĐỀ NHÓM MUỐN TEST]**
+- Chủ đề đang có trong prototype: Favorite movie, School life, Dream vacation, Future career
 
 ### Metrics
 
@@ -268,9 +268,9 @@ Nếu học sinh không muốn tham gia ngay cả khi có người thật miễn
 
 | Hạng mục | Nội dung |
 |---|---|
-| Đã có artifact chưa? | **[CẦN ĐIỀN: Có / Chưa]** |
-| Artifact là gì? | **[CẦN ĐIỀN]** Ví dụ: Google Form, matching sheet, script gọi 15 phút |
-| Link / ảnh / frame | **[CẦN ĐIỀN LINK HOẶC CHÈN ẢNH]** |
+| Đã có artifact chưa? | Có |
+| Artifact là gì? | Static 2-phone simulator - màn hình `Human Partner Pool`, có form join pool, thông tin level/free time/topic, tạo match và đánh dấu completed. |
+| Link / ảnh / frame | Prototype: [`./prototype/index.html`](./prototype/index.html); ảnh: [`prototype-2-partner-pool-tested.png`](./prototype/screenshots/prototype-2-partner-pool-tested.png) |
 
 ---
 
@@ -299,7 +299,7 @@ Ban đầu việc ghép cặp có thể thực hiện thủ công bằng:
 - Discord
 - Google Sheet
 - Admin Match
-- **[CẦN ĐIỀN CÔNG CỤ NHÓM DÙNG]**
+- Static 2-phone simulator trong `prototype/index.html`; nếu test thật có thể dùng Discord + Google Sheet + admin match
 
 Không cần xây backend phức tạp.
 
@@ -343,9 +343,9 @@ Khi đó AI có thể trở thành giải pháp thay thế để giải quyết 
 
 | Hạng mục | Nội dung |
 |---|---|
-| Đã có artifact chưa? | **[CẦN ĐIỀN: Có / Chưa]** |
-| Artifact là gì? | **[CẦN ĐIỀN]** Ví dụ: Find Partner screen, matching sheet, Discord flow |
-| Link / ảnh / frame | **[CẦN ĐIỀN LINK HOẶC CHÈN ẢNH]** |
+| Đã có artifact chưa? | Có |
+| Artifact là gì? | Static 2-phone simulator - màn hình `Omegle for English`, có nút Find Partner, trạng thái matched, chat giữa Minh và Linh. |
+| Link / ảnh / frame | Prototype: [`./prototype/index.html`](./prototype/index.html); ảnh: [`prototype-3-omegle-tested.png`](./prototype/screenshots/prototype-3-omegle-tested.png) |
 
 ---
 
@@ -361,8 +361,8 @@ Khi đó AI có thể trở thành giải pháp thay thế để giải quyết 
 
 ### Chốt nhanh
 
-- **Cách thuyết phục nhất khi present:** **[CẦN CHỌN]** Gợi ý: Wizard of Oz nếu muốn chứng minh hướng AI partner; Omegle for English nếu muốn chứng minh pain "không có người luyện đúng lúc".
-- **Cách dễ bị lớp phản biện nhất:** **[CẦN CHỌN]** Gợi ý: Wizard of Oz vì người thật phía sau có thể tạo chất lượng phản hồi tốt hơn AI thật; Omegle vì cần đủ người online.
+- **Cách thuyết phục nhất khi present:** Wizard of Oz, vì nó trực tiếp cho thấy trải nghiệm "luôn có người/AI phản hồi" và kiểm tra được người học có tiếp tục luyện khi nhận phản hồi ngay không.
+- **Cách dễ bị lớp phản biện nhất:** Wizard of Oz, vì người thật đứng sau có thể tạo phản hồi tốt hơn AI thật; cần nói rõ đây là test desirability/behavior, chưa phải test technical feasibility của AI.
 
 ---
 
@@ -463,14 +463,14 @@ AI có lợi thế vì:
 
 | Câu hỏi | Nội dung |
 |---|---|
-| Bạn sẽ mở link / frame nào khi present? | **[CẦN ĐIỀN LINK / FRAME]** |
-| Bạn muốn lớp phản biện mạnh nhất vào chỗ nào? | **[CẦN ĐIỀN]** Gợi ý: hypothesis có đang test đúng pain không; prototype nào rẻ nhưng học được nhiều nhất. |
+| Bạn sẽ mở link / frame nào khi present? | [`./prototype/index.html`](./prototype/index.html), bắt đầu từ sidebar để lần lượt mở Wizard of Oz, Partner Pool, Omegle English. |
+| Bạn muốn lớp phản biện mạnh nhất vào chỗ nào? | Prototype nào test đúng hypothesis mạnh nhất: học sinh cần partner luôn sẵn sàng, hay thật ra cần human connection/community? Ngoài ra, Wizard-of-Oz có đang overestimate chất lượng AI vì người thật trả lời phía sau không? |
 | Nếu chỉ có 30 giây để mở đầu, bạn sẽ nói gì? | Dự án của nhóm tôi test xem học sinh cấp 2 có thực sự cần một đối tác luyện ngoại ngữ luôn sẵn sàng hay không. Trước khi build AI speaking partner hoàn chỉnh, nhóm dùng 3 prototype rẻ: giả lập AI, ghép cặp người thật, và Omegle for English. |
 
 ### Câu hỏi muốn lớp phản biện
 
-1. **[CẦN ĐIỀN CÂU HỎI 1]**
-2. **[CẦN ĐIỀN CÂU HỎI 2]**
+1. Trong 3 prototype, cách nào chứng minh mạnh nhất rằng pain thật là thiếu đối tác luyện tập đúng thời điểm?
+2. Nếu học sinh thích Human Partner Pool hơn Wizard of Oz, nhóm nên pivot sang community/social learning hay vẫn giữ hướng AI speaking partner?
 
 Gợi ý:
 
@@ -486,14 +486,26 @@ Gợi ý:
 
 | Câu hỏi | Nội dung |
 |---|---|
-| Phản biện quan trọng nhất vừa nhận là gì? | **[CẦN ĐIỀN SAU PRESENT]** |
-| Trong 3 cách test, cách nào bị hỏi nhiều nhất? | **[CẦN ĐIỀN SAU PRESENT]** |
-| Cần chỉnh gì trên board / artifact? | **[CẦN ĐIỀN SAU PRESENT]** |
-| Điều gì muốn giữ nguyên sau phản biện? | **[CẦN ĐIỀN SAU PRESENT]** |
+| Phản biện quan trọng nhất vừa nhận là gì? | **[CẦN ĐIỀN SAU PRESENT THẬT]** |
+| Trong 3 cách test, cách nào bị hỏi nhiều nhất? | **[CẦN ĐIỀN SAU PRESENT THẬT]** |
+| Cần chỉnh gì trên board / artifact? | **[CẦN ĐIỀN SAU PRESENT THẬT]** |
+| Điều gì muốn giữ nguyên sau phản biện? | **[CẦN ĐIỀN SAU PRESENT THẬT]** |
 
 ---
 
-## 14. Checklist Trước Khi Nộp
+## 14. Kết Quả Tự Chạy Và Kiểm Tra Prototype
+
+| Prototype | Trạng thái tự kiểm tra | Bằng chứng / metric quan sát được | Cần chèn gì khi nộp |
+|---|---|---|---|
+| A - Wizard of Oz Chat | Đã chạy được. Đã nhập câu từ phía học sinh, gửi quick reply từ phía operator/AI Coach và bấm Like feedback. | Metrics hiển thị: `3 Messages`, `1 Feedback`, `1 Minutes`. | Đã có ảnh: [`prototype-1-wizard-of-oz-tested.png`](./prototype/screenshots/prototype-1-wizard-of-oz-tested.png). Nếu nộp qua board/slides, chèn ảnh screenshot prototype 1. |
+| B - Human Partner Pool | Đã chạy được. Đã điền form cho 2 học sinh, tạo match và đánh dấu buổi luyện completed. | Metrics hiển thị: `2 Signups`, `1 Matches`, `1 Completed`. | Đã có ảnh: [`prototype-2-partner-pool-tested.png`](./prototype/screenshots/prototype-2-partner-pool-tested.png). Nếu nộp qua board/slides, chèn ảnh screenshot prototype 2. |
+| C - Omegle for English | Đã chạy được. Đã bấm Find Partner ở 2 phía, hệ thống chuyển sang matched và gửi được tin nhắn qua lại. | Metrics hiển thị: `0 Queue`, `1 Matched`, `2 Messages`. | Đã có ảnh: [`prototype-3-omegle-tested.png`](./prototype/screenshots/prototype-3-omegle-tested.png). Nếu nộp qua board/slides, chèn ảnh screenshot prototype 3. |
+
+Ghi chú: prototype hiện là static HTML/CSS/JS, đủ để present hypothesis và artifact test rẻ. Chưa phải bản production, chưa có backend, tài khoản thật, lưu dữ liệu thật hoặc AI thật.
+
+---
+
+## 15. Checklist Trước Khi Nộp
 
 - [x] Tôi đã checkpoint lại `JTBD`
 - [x] Tôi đã chọn đúng `1 hypothesis`
@@ -505,4 +517,5 @@ Gợi ý:
 - [ ] Tôi đã điền thông tin cá nhân / nhóm
 - [ ] Tôi đã dán link artifact / ảnh / frame thật
 - [ ] Tôi đã ghi post-present notes sau khi present thật
+
 
